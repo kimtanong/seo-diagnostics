@@ -1,5 +1,7 @@
 # SEO Diagnostics
 
+[![Tests](https://github.com/kimtanong/seo-diagnostics/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/kimtanong/seo-diagnostics/actions/workflows/tests.yml)
+
 Offline sitemap and robots.txt checker for developers. Checks XML structure, same-origin absolute URLs, duplicate entries and sitemap declarations. No network requests or website modifications.
 
 ## Usage
@@ -11,7 +13,7 @@ python diagnose.py https://example.com https://example.com/sitemap.xml examples/
 python -m unittest -v
 ```
 
-Exit 0 = no detected issues, 1 = issues, 2 = invalid input. Supports a UTF-8 XML urlset, not sitemap indexes or gzip. Input limit: 5 MiB. Does not verify crawler access, robots rules, canonical tags or actual indexing. Tests included; execution pending.
+Exit 0 = no detected issues, 1 = issues, 2 = invalid input. Supports a UTF-8 XML urlset, not sitemap indexes or gzip. Input limit: 5 MiB. Does not verify crawler access, robots rules, canonical tags or actual indexing. See the live CI status above for test results.
 
 Maintainer: Kim Angelo Tanong (Kim Tanong) — https://kimangelotanong.pages.dev/
 
