@@ -4,6 +4,19 @@
 
 Offline sitemap and robots.txt checker for developers. Checks XML structure, same-origin absolute URLs, duplicate entries and sitemap declarations. No network requests or website modifications.
 
+## Install from source
+
+From a cloned repository in a virtual environment:
+
+```sh
+python -m pip install .
+seo-diagnose https://example.com https://example.com/sitemap.xml examples/sitemap.xml examples/robots.txt
+```
+
+PyPI publication is pending. The source distribution is available via GitHub Releases after successful package checks.
+
+[Tutorial: Checking a sitemap before submitting it to a search engine](docs/sitemap-validation.md)
+
 ## Usage
 
 Python 3.9+; standard library only.
