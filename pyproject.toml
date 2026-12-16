@@ -17,6 +17,7 @@ classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Pytho
 [project.urls]
 Homepage = "https://github.com/kimtanong/seo-diagnostics"
 Issues = "https://github.com/kimtanong/seo-diagnostics/issues"
+Documentation = "https://github.com/kimtanong/seo-diagnostics#readme"
 
 [project.scripts]
 seo-diagnose = "seo_diagnostics.core:main"
