@@ -1,5 +1,7 @@
 # SEO Diagnostics
 
+[![PyPI version](https://img.shields.io/pypi/v/seo-diagnostics)](https://pypi.org/project/seo-diagnostics/) [![Package checks](https://github.com/kimtanong/seo-diagnostics/actions/workflows/package.yml/badge.svg?branch=main)](https://github.com/kimtanong/seo-diagnostics/actions/workflows/package.yml)
+
 [![Tests](https://github.com/kimtanong/seo-diagnostics/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/kimtanong/seo-diagnostics/actions/workflows/tests.yml)
 
 Offline sitemap and robots.txt checker for developers. Checks XML structure, same-origin absolute URLs, duplicate entries and sitemap declarations. No network requests or website modifications.
@@ -11,6 +13,18 @@ python -m pip install seo-diagnostics
 ```
 
 [Public PyPI distribution](https://pypi.org/project/seo-diagnostics/) · Initial published version: 0.2.0.
+
+## Try it in a minute
+
+Try the checker without contacting a live website. Create an empty working directory and save these fictional fixtures:
+
+```sh
+printf '%s\n' '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://example.com/</loc></url></urlset>' > sitemap.xml
+printf 'User-agent: *\nAllow: /\nSitemap: https://example.com/sitemap.xml\n' > robots.txt
+seo-diagnose https://example.com https://example.com/sitemap.xml sitemap.xml robots.txt
+```
+
+This valid example should exit 0. It tests document consistency, not indexing or live crawler access.
 
 ## Install from source
 
